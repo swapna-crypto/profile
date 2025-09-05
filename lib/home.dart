@@ -34,7 +34,7 @@ class HomePage extends StatelessWidget {
                 child: const CircleAvatar(
                   radius: 80,
                   backgroundImage: AssetImage(
-                    " ", // <-- your local asset image
+                    "Assets/Swapna.jpeg ", // <-- your local asset image
                   ),
                   backgroundColor: Colors.transparent,
                 ),
